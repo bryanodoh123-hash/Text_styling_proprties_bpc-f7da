@@ -1,0 +1,48 @@
+.hero-name {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 60px;
+    font-weight: bold;
+    color:chartreuse;
+    text-shadow: 5px 5px rgb(255, 153, 0);
+}
+
+body {
+    background-color: darkblue;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.tagline {
+    font-style: italic;
+    color: rgb(162, 220, 240);
+}
+
+.label {
+    text-transform: uppercase;
+    text-decoration: underline;
+    color: coral;
+}
+
+.weakness {
+    text-decoration: line-through;
+    color:gray;
+}
+
+.power {
+    font-weight: bold;
+    color: lightgreen;
+}
+
+.badge {
+    font-size: 28px;
+    font-weight: bold;
+    color: gold;
+    transform: rotate(-15deg);
+    transform-origin: left top;
+    float: right;
+}
+
+.made-by {
+    color:coral;
+    font-style: italic;
+}
